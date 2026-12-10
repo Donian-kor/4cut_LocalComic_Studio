@@ -3,7 +3,6 @@ import logging
 from pathlib import Path
 
 from PySide6.QtCore import QObject
-from PySide6.QtWidgets import QMessageBox
 
 from studio.core.presets import ART_STYLE_PRESETS, STYLE_PRESETS
 from studio.models.chat import ChatMessageData, ChatSession

@@ -253,7 +253,7 @@ def generate_with_llm(lm_client, model_file, resources_dir, model_id, template_n
     except (OSError, ValueError):
         base_template = None
 
-    errors = []
+    errors: list[str] = []
     for attempt in range(1, max(1, int(retries)) + 1):
         data = lm_client.chat_json(SYSTEM_PROMPT, build_llm_prompt(model_file, base_template, errors or None))
         errors = validate_workflow(data, model_file=model_file)

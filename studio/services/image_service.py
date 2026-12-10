@@ -1,12 +1,13 @@
 import logging
 from pathlib import Path
+from typing import Any
 
 from PIL import Image, ImageDraw
 
 from studio.services.bubble import find_font
 from studio.services.bubble_detector import BubbleDetector
 
-_FONT_CACHE = {}
+_FONT_CACHE: dict[tuple[str, int], Any] = {}
 logger = logging.getLogger(__name__)
 
 
